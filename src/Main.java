@@ -37,14 +37,14 @@ public class Main {
         bootcamp.getConteudos().add(mentoria);
 
         Dev devCaio = new Dev();
-        devCaio.setNome("Camila");
+        devCaio.setNome("Caio");
         devCaio.inscreverBootcamp(bootcamp);
-        System.out.println("Conteúdos Inscritos Camila:" + devCaio.getConteudosInscritos());
+        System.out.println("Conteúdos Inscritos Caio:" + devCaio.getConteudosInscritos());
         devCaio.progredir();
         devCaio.progredir();
         System.out.println("-");
-        System.out.println("Conteúdos Inscritos Camila:" + devCaio.getConteudosInscritos());
-        System.out.println("Conteúdos Concluídos Camila:" + devCaio.getConteudosConcluidos());
+        System.out.println("Conteúdos Inscritos Caio:" + devCaio.getConteudosInscritos());
+        System.out.println("Conteúdos Concluídos Caio:" + devCaio.getConteudosConcluidos());
         System.out.println("XP:" + devCaio.calcularTotalXp());
 
         System.out.println("-------");
